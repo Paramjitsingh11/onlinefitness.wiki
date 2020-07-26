@@ -1,7 +1,6 @@
 
 ![best online personal trainer ](https://www.parambodyfitmind.com/wp-content/uploads/2020/06/Best_Online_Personal_Trainer.jpg)
 
-## Thing You need to know before choosing online fitness coaching!
 
 Like others, it is obvious that you are also stuck at home now and unsure about losing weight and getting back to your healthy self. Honestly staying at home is not the greatest motivation to stop crunching on junk food.
 Millions of people struggle with their body image. It's normal to look into the mirror and be unsatisfied. After all, we are all humans, the good news however is that there’s always room for improvement.
